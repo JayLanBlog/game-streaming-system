@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "E:/AI/graph/game/game-stream-mobile/build_nmake/tests/CMakeFiles/game_stream_tests.dir/embed.manifest"

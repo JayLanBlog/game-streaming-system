@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Game Stream</string>
+    <string name="status_connecting">连接中...</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_disconnected">未连接</string>
+    <string name="btn_connect">连接</string>
+    <string name="btn_disconnect">断开</string>
+    <string name="hint_ip">PC IP 地址</string>
+    <string name="hint_port">端口</string>
+    <string name="stats_fps">FPS: %d</string>
+    <string name="stats_latency">延迟: %d ms</string>
+    <string name="stats_bitrate">码率: %.1f Mbps</string>
+    <string name="stats_resolution">分辨率: %dx%d</string>
+</resources>

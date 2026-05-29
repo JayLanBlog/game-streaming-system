@@ -1,0 +1,47 @@
+# Build outputs
+build/
+build2/
+build3/
+build_msbuild/
+out/
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+.venv/
+venv/
+
+# Gradle/Android build
+.gradle/
+*.apk
+apk_build/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp/test artifacts
+*.gsr
+*.log
+solo_preview/
+
+# Environment
+.env
+.env.local

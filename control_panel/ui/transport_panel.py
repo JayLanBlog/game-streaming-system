@@ -47,7 +47,7 @@ class TransportPanel(QWidget):
         video_lyt = QHBoxLayout()
         video_lyt.addWidget(QLabel("Video:"))
         self.video_path_edit = QLineEdit(settings.DEFAULT_HOST)
-        self.video_path_edit.setText(r"E:\AI\graph\game\solo_preview\test_recording.mp4")
+        self.video_path_edit.setText(settings.DEFAULT_VIDEO_PATH)
         self.video_path_edit.setVisible(False)
         video_lyt.addWidget(self.video_path_edit)
         self.btn_browse = QPushButton("Browse")

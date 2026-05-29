@@ -5,6 +5,7 @@ from PySide6.QtCore import QObject, Signal
 from core.emulator_manager import EmulatorManager
 from core.stream_sender import StreamSender
 from core.stats_collector import StatsCollector
+from config import settings
 
 
 class Controller(QObject):
@@ -67,9 +68,8 @@ class Controller(QObject):
             self.sender.send_video_frames(video_path, fps=self._config["fps"])
         else:
             self.global_status.emit("Tile mode...")
-            vp_default = r"E:\AI\graph\game\solo_preview\test_recording.mp4"
             vp = video_path if video_path and os.path.exists(video_path) else (
-                vp_default if os.path.exists(vp_default) else None)
+                settings.DEFAULT_VIDEO_PATH if os.path.exists(settings.DEFAULT_VIDEO_PATH) else None)
             self.sender.send_test_frames(
                 frame_count=999999, fps=self._config["fps"],
                 tile_cols=self._config["tile_cols"], tile_rows=self._config["tile_rows"],

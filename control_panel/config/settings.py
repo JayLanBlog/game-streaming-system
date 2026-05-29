@@ -20,6 +20,7 @@ APP_ACTIVITY = "com.gamestream.viewer.GameStreamActivity"
 DEFAULT_HOST = "127.0.0.1"
 DEFAULT_PORT = 9999
 DEFAULT_MODE = "TCP"
+DEFAULT_VIDEO_PATH = r"E:\AI\graph\game\solo_preview\test_recording.mp4"
 
 # 编码参数默认值
 DEFAULT_ENCODER = "NVENC"
